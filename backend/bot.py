@@ -3,15 +3,15 @@ from pathlib import Path
 from dotenv import load_dotenv
 from loguru import logger
 
+# load env early from the backend directory
+env_path = Path(__file__).parent / ".env"
+load_dotenv(dotenv_path=env_path, override=True)
+
 from pipecat.runner.run import main
 from pipecat.runner.types import RunnerArguments
 from pipecat.runner.utils import create_transport
 from pipecat.transports.base_transport import TransportParams
 from pipecat.transports.websocket.fastapi import FastAPIWebsocketParams
-
-# load env early from the backend directory
-env_path = Path(__file__).parent / ".env"
-load_dotenv(dotenv_path=env_path, override=True)
 
 from bot.pipeline import build_task
 from pipecat.pipeline.runner import PipelineRunner

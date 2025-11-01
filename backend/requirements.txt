@@ -1,4 +1,13 @@
-pipecat-ai[runner,webrtc,silero]==0.0.92
+# Core Pipecat with necessary features
+pipecat-ai[runner,webrtc,silero,google,sarvam]==0.0.92
+
+# Sarvam AI official SDK (use latest stable version)
+sarvamai>=0.1.21
+
+# Google Gemini
+google-genai>=0.3
+
+# Utilities
 python-dotenv>=1.0
 loguru>=0.7
 aiohttp>=3.9
