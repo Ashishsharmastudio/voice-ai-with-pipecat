@@ -1,0 +1,4 @@
+pipecat-ai[runner,webrtc,silero]==0.0.92
+python-dotenv>=1.0
+loguru>=0.7
+aiohttp>=3.9
